@@ -1,6 +1,6 @@
 # Amazon Clone (Front-end)
 
-A static front-end clone of an older Amazon home page, built with HTML and CSS to practise page layout.
+A static front-end clone of Amazon home page, built with HTML and CSS to practise page layout.
 
 > Learning project only. Not affiliated with or endorsed by Amazon.
 
