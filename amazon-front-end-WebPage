@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="amz.css">
+</head>
+
+<body>
+    <header>
+      <div class="nav-bar">
+           <div class="nav-logo">
+            <div class="logo"></div>
+           </div>
+
+            <div class="nav-address border">
+            <div class="add-icon">
+                <i class="fa-solid fa-location-dot"></i>
+             </div>
+             <div class="add-txt">
+             <p class="add-first">Deliver to</p>
+             <p class="add-second">India</p>
+             </div>
+            </div>
+
+             <div class="nav-search">
+                <select class="search-select"> 
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon" class="search-input">
+           <div class="search-icon border">
+                  <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+      
+            <div class="nav-lang border">
+                <div class="lang-icon">
+                </div>
+                <p class="lang-txt"> EN </p>
+                <div class="sort-down">
+                  <i class="fa-solid fa-sort-down"></i>
+                </div> 
+            </div>         
+                <div class="nav-line border">
+                    <p class="line1"> 
+                        Hello, sign in
+                    </p>
+                    <p class="line2">
+                        Account & Lists
+                    </p>
+                 <div class="sort-down2">
+                     <i class="fa-solid fa-sort-down"></i>
+                 </div> 
+                </div> 
+
+            <div class="nav-returns border">
+                    <p class="line4">Returns</p>
+                    <p class="line5">& Orders</p>
+            </div>
+            <div class="nav-cart ">
+                <i class="fa-solid fa-cart-shopping"></i> 
+                <span class="cart-count">0</span>
+            </div>   
+            </div> 
+           </div>
+
+      </div>
+
+    <div class="panel">
+        <div class="bars border"><i class="fa-solid fa-bars"></i>
+        <div class="box1">All</div>
+        </div>
+
+        <div class="box2 border">Prime Video</div>
+        <div class="box3 border">Coupons</div>
+        <div class="box4 border">Customer Service</div>
+        <div class="box5 border">Today's Deals</div>
+        <div class="box6 border">Registry</div>
+        <div class="box7 border">Gift Cards</div>
+        <div class="box8 border">Sell</div>
+    </div>
+    </header>
+    <div class="hero-sec">
+     <div class="hero-msg">
+      <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.</p> <a class="hero-link">Click here to go to amazon.in</a> 
+     </div>
+    </div>
+    <div class="shop-sec">
+        <div class="shop-box1">
+            <div class="box1-content"><h2>Get your game on</h2></div>
+            <div class="img-box1 border2"> </div>
+            <div class="link-box1 border2">Shop gaming</div>
+        </div>
+        <div class="shop-box2">
+            <div class="box2-content"><h2>Shop Fashion for less</h2></div>
+            <div class="img1-box2"><p class="img1-txt">Jeans under $50</p></div>
+            <div class="img2-box2 "><p class="img1-txt">Tops under $25</p></div>
+            <div class="img3-box2"><p class="img1-txt">Dresses under $30</p></div>
+            <div class="img4-box2"><p class="img1-txt">Shoes under $50</p></div>
+            <div class="link-box2 border2">See all deals</div>
+        </div>
+        <div class="shop-box3">
+            <div class="box3-content"><h2>Top categories in Kitchen appliances</h2></div>
+            <div class="img1-box3 border2"> <p class="label1-txt ">Cooker</p>  </div>
+            <div class="box3-images">
+             <div class="img2-box3 border2"> <p class="label2-txt ">Coffee</p> </div>
+             <div class="img3-box3 border2"> <p class="label3-txt ">Pots and Pans</p> </div>
+             <div class="img4-box3 border2"> <p class="label4-txt ">Kettles</p> </div>
+            </div> 
+             <div class="link-box3 border2">Explore all products in Kitchen</div>
+        </div>
+        <div class="shop-box4">
+            <div class="box4-content"><h2>Fantastic Finds for Home</h2></div>
+            <div class="img1-box4 border2"> <p class="txt1">Kitchen</p> </div>
+            <div class="img2-box4 border2"> <p class="txt2">Home Decor</p> </div>
+            <div class="img3-box4 border2"> <p class="txt3">Dining</p> </div>
+            <div class="img4-box4 border2"> <p class="txt4">Smart Home</p> </div>
+            <div class="link-box4 border2">See all deals</div>
+        </div>    
+    </div> 
+</body>
+</html>
